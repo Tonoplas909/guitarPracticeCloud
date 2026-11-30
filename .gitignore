@@ -5,3 +5,6 @@ out-tsc/
 .env
 .env.local
 .DS_Store
+
+# Projet de montage de la vidéo (non versionné)
+video/

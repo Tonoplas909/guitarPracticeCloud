@@ -8,6 +8,15 @@ et égaliseur.
 Angular 22 (Signals, composants standalone) devant une API Express + MongoDB.
 Les métadonnées vivent dans MongoDB, les octets audio sur le disque du serveur.
 
+## Vidéo de présentation (2 min 30)
+
+[![Vidéo de présentation de Guitar Practice Cloud](docs/media/presentation-miniature.png)](docs/media/presentation.mp4)
+
+Cliquer sur l'image pour ouvrir la vidéo
+([`docs/media/presentation.mp4`](docs/media/presentation.mp4)). Elle a été
+réalisée avec [HyperFrames](https://hyperframes.heygen.com) à partir
+d'enregistrements de l'application réelle.
+
 ---
 
 ## Fonctionnalités
