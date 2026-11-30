@@ -10,12 +10,9 @@ Les métadonnées vivent dans MongoDB, les octets audio sur le disque du serveur
 
 ## Vidéo de présentation (2 min 30)
 
-[![Vidéo de présentation de Guitar Practice Cloud](docs/media/presentation-miniature.png)](docs/media/presentation.mp4)
 
-Cliquer sur l'image pour ouvrir la vidéo
-([`docs/media/presentation.mp4`](docs/media/presentation.mp4)). Elle a été
-réalisée avec [HyperFrames](https://hyperframes.heygen.com) à partir
-d'enregistrements de l'application réelle.
+
+https://github.com/user-attachments/assets/f6d9783d-a8ed-42f1-a034-c6d78df78d4e
 
 ---
 
