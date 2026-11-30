@@ -10,9 +10,7 @@ Les métadonnées vivent dans MongoDB, les octets audio sur le disque du serveur
 
 ## Vidéo de présentation (5 min)
 
-
-
-https://github.com/user-attachments/assets/f6d9783d-a8ed-42f1-a034-c6d78df78d4e
+https://github.com/user-attachments/assets/920411dc-f58f-49c5-8031-120b45bf2149
 
 ---
 
