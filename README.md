@@ -8,7 +8,7 @@ et égaliseur.
 Angular 22 (Signals, composants standalone) devant une API Express + MongoDB.
 Les métadonnées vivent dans MongoDB, les octets audio sur le disque du serveur.
 
-## Vidéo de présentation (2 min 30)
+## Vidéo de présentation (5 min)
 
 
 
